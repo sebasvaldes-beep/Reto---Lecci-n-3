@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f0f0;
+}
+
+/* contenedor centrado */
+.contenedor {
+    width: 960px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+}
+
+/* titulo centrado */
+h1 {
+    text-align: center;
+}
+
+/* columnas */
+.columnas {
+    display: flex;
+}
+
+/* izquierda */
+.izquierda {
+    width: 260px;
+    padding: 10px;
+}
+
+/* derecha */
+.derecha {
+    width: 700px;
+    padding: 10px;
+}
+
+/* 3 columnas texto */
+.tres-columnas {
+    column-count: 3;
+    column-gap: 20px;
+}
